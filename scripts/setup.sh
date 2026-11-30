@@ -162,3 +162,11 @@ if [ ! -f public/v25/source.mp4 ]; then
   rm public/v25/raw.mp4
 fi
 fetch v25 1HJssMD8iYFpRv7Rr3hwdTMdbRoD0Cakt 85 10 40   # 19MTR motor bajet row (subtitles)
+# v26 post-event recap (H.264 .MOV): remux to mp4
+if [ ! -f public/v26/source.mp4 ]; then
+  mkdir -p public/v26
+  curl -sSL -o public/v26/raw.mov "https://drive.usercontent.google.com/download?id=1yB6SLwKXjxze729E2I9zQOhPGtWFs4x3&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v26/raw.mov -c:v copy -c:a aac -b:a 192k -movflags +faststart public/v26/source.mp4
+  rm public/v26/raw.mov
+fi
+fetch v26 1yB6SLwKXjxze729E2I9zQOhPGtWFs4x3 85 10 40   # 19MTR post-event recap
