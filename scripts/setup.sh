@@ -194,3 +194,11 @@ if [ ! -f public/v29/source.mp4 ]; then
   rm public/v29/raw.mp4
 fi
 fetch v29 1QUAdOC0hkF1951lajBy7aj8q0lZ-QUwf 85 10 40   # 19MTR 3x Honda PCX
+# v30 LC135 bajet (rotated HEVC 1920x1080): transcode to upright H.264 1080x1920
+if [ ! -f public/v30/source.mp4 ]; then
+  mkdir -p public/v30
+  curl -sSL -o public/v30/raw.mp4 "https://drive.usercontent.google.com/download?id=1el6RxqJ8CkMrNkXejwIijs_GrF66JAkh&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v30/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v30/source.mp4
+  rm public/v30/raw.mp4
+fi
+fetch v30 1el6RxqJ8CkMrNkXejwIijs_GrF66JAkh 85 10 40   # 19MTR LC135 bajet RM3,999
