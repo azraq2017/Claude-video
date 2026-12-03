@@ -178,3 +178,11 @@ if [ ! -f public/v27/source.mp4 ]; then
   rm public/v27/raw.mov
 fi
 fetch v27 10PvW9g6SR7YL7qfcY2WyfmqgIXIHei-z 85 10 40   # 19MTR post-event #2
+# v28 trade-in motor busuk (1072x1920 H.264): scale to 1080x1920
+if [ ! -f public/v28/source.mp4 ]; then
+  mkdir -p public/v28
+  curl -sSL -o public/v28/raw.mp4 "https://drive.usercontent.google.com/download?id=1g0zW8UVgYWOSip15Lo6ktdT1F1kCW_iF&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v28/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v28/source.mp4
+  rm public/v28/raw.mp4
+fi
+fetch v28 1g0zW8UVgYWOSip15Lo6ktdT1F1kCW_iF 85 10 40   # 19MTR trade-in motor busuk
