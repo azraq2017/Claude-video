@@ -65,6 +65,12 @@ Add the clip with `"mute": true` in edl.json (picture stays, voice + its caption
 bring the music up over it with `musicBoost: [{ from, to, level }]` (level ≈ 0.8 ≈ speech loudness).
 `QuoteLabel badge={false}` hides the quote badge (user asked for that on a closing label).
 
+## Cutting rule (user, Dec 2026): never cut mid-sentence or mid-word
+Build the EDL with `scripts/sentence_edl.py` — choose sentences to keep by index; it cuts only at
+sentence ends and only inside measured silence (>= 80 ms below -42 dB on the 16 kHz voice), and if the
+speaker runs straight into a dropped sentence with no pause, it keeps that sentence instead of chopping.
+Always re-transcribe the cut audio to confirm every sentence is complete before rendering.
+
 ## Dark footage
 If the user says footage looks dark, grade the SOURCE with ffmpeg before editing (keeps Remotion fast):
 `curves=all='0/0 0.18/0.27 0.45/0.53 0.8/0.84 1/1',eq=saturation=1.1:contrast=1.03,unsharp=5:5:0.4`

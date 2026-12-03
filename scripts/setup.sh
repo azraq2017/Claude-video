@@ -170,3 +170,11 @@ if [ ! -f public/v26/source.mp4 ]; then
   rm public/v26/raw.mov
 fi
 fetch v26 1yB6SLwKXjxze729E2I9zQOhPGtWFs4x3 85 10 40   # 19MTR post-event recap
+# v27 post-event #2 (H.264 .MOV): remux to mp4
+if [ ! -f public/v27/source.mp4 ]; then
+  mkdir -p public/v27
+  curl -sSL -o public/v27/raw.mov "https://drive.usercontent.google.com/download?id=10PvW9g6SR7YL7qfcY2WyfmqgIXIHei-z&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v27/raw.mov -c:v copy -c:a aac -b:a 192k -movflags +faststart public/v27/source.mp4
+  rm public/v27/raw.mov
+fi
+fetch v27 10PvW9g6SR7YL7qfcY2WyfmqgIXIHei-z 85 10 40   # 19MTR post-event #2

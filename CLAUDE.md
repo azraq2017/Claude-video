@@ -10,3 +10,4 @@
 - Reply to the user in Malay unless they write in English.
 - **Every video ends with its brand outro** (see docs/STYLE_MINIMAL.md): 19 Motor Trading → `outro: true`;
   Tas Tech (phone/TV/laptop repair) → `outro: true, outroBrand: "tastech"` (logo carries ® — registered trademark).
+- **Never cut mid-sentence or mid-word** — build EDLs with `scripts/sentence_edl.py` (cuts only in real silence at sentence ends).

@@ -9,6 +9,7 @@ Vertical 1080×1920 edits for TikTok / IG Reels. One shared engine, one folder p
 | `Showroom` | 19 Motor Trading — Y15ZR, LC135, skuter | 86s |
 | `StokBaru` | Stok baru sampai — E-Bonus, Lagenda 2022, LC (min 1:31) | 94s |
 | `EventAkhirTahun` | 19 Motor Trading — event Jualan Penghabisan Stok 26–29 Nov: 7-clip montage on the user's voice-over, subtitles, hype effects + outro | 68s |
+| `PostEvent2` | 19 Motor Trading — post-event #2 (Yamaha Sukan RM2,600 OTR …), sentence-safe cuts, minimal + outro | 107s |
 | `PostEvent` | 19 Motor Trading — post-event recap (±100 biji terjual), minimal + outro | 126s |
 | `MotorBajet` | 19 Motor Trading — sebaris motor bajet RM1,500–RM2,150 + lokasi event, subtitles + outro | 72s |
 | `EventClearStock` | 19 Motor Trading — event clear stock (Kamis–Ahad 26–29 Nov): infographics only, original video/audio untouched | 117s |
