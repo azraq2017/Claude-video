@@ -61,7 +61,9 @@
     "preview:v27": "remotion render PostEvent2 out/postevent2_preview_720p.mp4 --scale=0.6666666666666666 --crf=24 --timeout=120000",
     "render:v27": "remotion render PostEvent2 out/postevent2_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/postevent2_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/postevent2_FINAL_1080p.mp4",
     "preview:v28": "remotion render TradeInBusuk out/tradeinbusuk_preview_720p.mp4 --scale=0.6666666666666666 --crf=24 --timeout=120000",
-    "render:v28": "remotion render TradeInBusuk out/tradeinbusuk_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/tradeinbusuk_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/tradeinbusuk_FINAL_1080p.mp4"
+    "render:v28": "remotion render TradeInBusuk out/tradeinbusuk_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/tradeinbusuk_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/tradeinbusuk_FINAL_1080p.mp4",
+    "preview:v29": "remotion render PcxTiga out/pcxtiga_preview_720p.mp4 --scale=0.6666666666666666 --crf=24 --timeout=120000",
+    "render:v29": "remotion render PcxTiga out/pcxtiga_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/pcxtiga_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/pcxtiga_FINAL_1080p.mp4"
   },
   "dependencies": {
     "@fontsource/anton": "^5.3.0",
