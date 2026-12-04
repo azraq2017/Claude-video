@@ -33,11 +33,12 @@ import { postEvent2 } from "./projects/post-event2";
 import { tradeInBusuk } from "./projects/trade-in-busuk";
 import { pcxTiga } from "./projects/pcx-tiga";
 import { lcBajet } from "./projects/lc-bajet";
+import { varioLaku } from "./projects/vario-laku";
 import { EventPromo, EVENT_FRAMES } from "./projects/event-akhir-tahun/EventPromo";
 import { OutroPreview, OUTRO_FRAMES } from "./brand/Outro19";
 import { OutroTasTechPreview, TT_OUTRO_FRAMES } from "./brand/OutroTasTech";
 
-const PROJECTS: Project[] = [tolakMotor, repairPhone, showroom, stokBaru, ex5Mahal, phoneLama, repairTv, stokWalkthrough, minimalDemo, promoDeepavali, offerBos, antiScam, tolakPhone, stok100, lc2999, lagenda1950, lcV4, lagendaBiru, ex5Restore, yamahaSport, xmaxV1, vario150, lc135Row, eventLelong, eventClearStock, motorBajet, postEvent, postEvent2, tradeInBusuk, pcxTiga, lcBajet];
+const PROJECTS: Project[] = [tolakMotor, repairPhone, showroom, stokBaru, ex5Mahal, phoneLama, repairTv, stokWalkthrough, minimalDemo, promoDeepavali, offerBos, antiScam, tolakPhone, stok100, lc2999, lagenda1950, lcV4, lagendaBiru, ex5Restore, yamahaSport, xmaxV1, vario150, lc135Row, eventLelong, eventClearStock, motorBajet, postEvent, postEvent2, tradeInBusuk, pcxTiga, lcBajet, varioLaku];
 
 // Projects hold functions/typed arrays, so pass them by closure instead of
 // (JSON-serialised) defaultProps.

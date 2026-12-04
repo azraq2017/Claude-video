@@ -202,3 +202,11 @@ if [ ! -f public/v30/source.mp4 ]; then
   rm public/v30/raw.mp4
 fi
 fetch v30 1el6RxqJ8CkMrNkXejwIijs_GrF66JAkh 85 10 40   # 19MTR LC135 bajet RM3,999
+# v31 Vario laku keras (1072x1920 H.264): scale to 1080x1920
+if [ ! -f public/v31/source.mp4 ]; then
+  mkdir -p public/v31
+  curl -sSL -o public/v31/raw.mp4 "https://drive.usercontent.google.com/download?id=1ySWF3Vb2OBhv070zT3YuGuqIZFt3x-D6&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v31/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v31/source.mp4
+  rm public/v31/raw.mp4
+fi
+fetch v31 1ySWF3Vb2OBhv070zT3YuGuqIZFt3x-D6 85 10 40   # 19MTR Vario laku keras
