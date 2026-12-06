@@ -210,3 +210,11 @@ if [ ! -f public/v31/source.mp4 ]; then
   rm public/v31/raw.mp4
 fi
 fetch v31 1ySWF3Vb2OBhv070zT3YuGuqIZFt3x-D6 85 10 40   # 19MTR Vario laku keras
+# v32 Suzuki VS125 (rotated HEVC 1920x1080): transcode to upright H.264 1080x1920
+if [ ! -f public/v32/source.mp4 ]; then
+  mkdir -p public/v32
+  curl -sSL -o public/v32/raw.mp4 "https://drive.usercontent.google.com/download?id=1TSMuVaRESLZXtdcbvcSM53Fep_19aSLx&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v32/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v32/source.mp4
+  rm public/v32/raw.mp4
+fi
+fetch v32 1TSMuVaRESLZXtdcbvcSM53Fep_19aSLx 85 10 40   # 19MTR Suzuki VS125

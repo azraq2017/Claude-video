@@ -67,7 +67,9 @@
     "preview:v30": "remotion render LcBajet out/lcbajet_preview_720p.mp4 --scale=0.6666666666666666 --crf=24 --timeout=120000",
     "render:v30": "remotion render LcBajet out/lcbajet_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/lcbajet_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/lcbajet_FINAL_1080p.mp4",
     "preview:v31": "remotion render VarioLaku out/variolaku_preview_720p.mp4 --scale=0.6666666666666666 --crf=24 --timeout=120000",
-    "render:v31": "remotion render VarioLaku out/variolaku_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/variolaku_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/variolaku_FINAL_1080p.mp4"
+    "render:v31": "remotion render VarioLaku out/variolaku_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/variolaku_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/variolaku_FINAL_1080p.mp4",
+    "preview:v32": "remotion render SuzukiVs125 out/suzukivs125_preview_720p.mp4 --scale=0.6666666666666666 --crf=24 --timeout=120000",
+    "render:v32": "remotion render SuzukiVs125 out/suzukivs125_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/suzukivs125_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/suzukivs125_FINAL_1080p.mp4"
   },
   "dependencies": {
     "@fontsource/anton": "^5.3.0",
