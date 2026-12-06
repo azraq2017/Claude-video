@@ -1,12 +1,12 @@
 import React from "react";
-import { QuoteLabel } from "../../components/Minimal";
+import { PricePop, QuoteLabel } from "../../components/Minimal";
 import { createBase, Gfx, Project } from "../../project";
 import edl from "./edl.json";
 import words from "./words.json";
 import faces from "./faces.json";
 
 /**
- * Video 32 — 19 Motor Trading, Suzuki VS125 (KBB 9366), classic scooter, voice-over, no price given.
+ * Video 32 — 19 Motor Trading, Suzuki VS125 (KBB 9366), classic scooter, voice-over, price RM2,700 (given by the user).
  * Outdoors with steady background noise: cuts at the quietest 80 ms of each pause, every clip
  * re-transcribed in isolation (no word clipped). MINIMAL STYLE, no subtitles, 19MTR outro.
  * No stress hits (no trade-in / jackpot price / promotion in this video).
@@ -23,10 +23,10 @@ const L = (from: number, to: number, lines: string[], highlight?: number, badge 
 const GRAPHICS: Gfx[] = [
   // Hook: model up front
   fixed({ from: 0, dur: HOOK_END, height: 0, render: (d) => (
-    <QuoteLabel dur={d} lines={["Suzuki VS125", "Motor lama, tapi cun ✨"]} highlight={0} top={TOP} left={90} />
+    <PricePop dur={d} price="RM2,700" model="Suzuki VS125 · lama tapi cun" left={90} top={TOP} fontSize={150} />
   ) }),
 
-  L(0.1, 3.4, ["Suzuki VS125"], 0),
+  fixed(gfx(0.1, 3.6, 0, (d) => <PricePop dur={d} price="RM2,700" model="Suzuki VS125" left={90} top={TOP} fontSize={150} />)),
   L(3.7, 11.35, ["Second hand", "Body semua cun ✅"], 1),
   L(12.4, 16.5, ["Engine OK ✅", "Starter berfungsi ✅"]),
   L(17.3, 19.8, ["Motor comel 🥰"], 0),
