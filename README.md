@@ -15,7 +15,7 @@ Vertical 1080×1920 edits for TikTok / IG Reels. One shared engine, one folder p
 | `LcBajet` | 19 Motor Trading — Yamaha LC135 harga bajet RM3,999 (voice-over), minimal + outro | 36s |
 | `VarioLaku` | 19 Motor Trading — Vario 150 laku keras (Repsol RM4,800, Spacy RM2,500), minimal + outro | 110s |
 | `SuzukiVs125` | 19 Motor Trading — Suzuki VS125 RM2,700 classic scooter (voice-over), minimal + outro | 38s |
-| `Lc3900` | 19 Motor Trading — LC135 RM3,900, trade-in lebih RM2K, LC restore stock, minimal + outro | 90s |
+| `Lc3900` | 19 Motor Trading — LC135 RM3,900, trade-in lebih RM2K, LC restore stock, minimal + outro | 99s |
 | `PostEvent` | 19 Motor Trading — post-event recap (±100 biji terjual), minimal + outro | 126s |
 | `MotorBajet` | 19 Motor Trading — sebaris motor bajet RM1,500–RM2,150 + lokasi event, subtitles + outro | 72s |
 | `EventClearStock` | 19 Motor Trading — event clear stock (Kamis–Ahad 26–29 Nov): infographics only, original video/audio untouched | 117s |

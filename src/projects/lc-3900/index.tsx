@@ -30,6 +30,8 @@ const GRAPHICS: Gfx[] = [
   L(10.75, 12.5, ["Dekat? Boleh test dulu ✅"]),
   // trade-in — STRESS
   fixed(gfx(12.55, 17.45, 0, (d) => <StressHit dur={d} kind="trade-in" lines={["Motor kapcai / lama?", "Boleh trade-in"]} top={TOP - 40} left={90} />)),
+  L(20.8, 23.3, ["Dekat? Test dulu ✅"]),
+  L(23.4, 25.9, ["Motor ni memang cantik ✨"]),
   L(39.25, 46.6, ["Trade-in kita bagi", "lebih dari RM2K ✅"], 1),
   L(47.7, 52.9, ["Motor cantik elok?", "Dekat RM3K pun ada 🔥"], 1),
   L(52.95, 56.25, ["Boleh test & trade-in ✅"]),
