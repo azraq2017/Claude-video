@@ -218,3 +218,11 @@ if [ ! -f public/v32/source.mp4 ]; then
   rm public/v32/raw.mp4
 fi
 fetch v32 1TSMuVaRESLZXtdcbvcSM53Fep_19aSLx 85 10 40   # 19MTR Suzuki VS125
+# v33 LC135 RM3,900 + trade-in (1072x1920 H.264): scale to 1080x1920
+if [ ! -f public/v33/source.mp4 ]; then
+  mkdir -p public/v33
+  curl -sSL -o public/v33/raw.mp4 "https://drive.usercontent.google.com/download?id=1yzbfBsQP150yY558MxVg7aELwUcoiofq&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v33/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v33/source.mp4
+  rm public/v33/raw.mp4
+fi
+fetch v33 1yzbfBsQP150yY558MxVg7aELwUcoiofq 85 10 40   # 19MTR LC135 RM3,900 + trade-in
