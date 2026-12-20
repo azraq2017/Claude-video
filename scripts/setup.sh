@@ -242,3 +242,11 @@ if [ ! -f public/v35/source.mp4 ]; then
   rm public/v35/raw.mp4
 fi
 fetch v35 18nILvpuZDodx25Fo7kM-ji_CBbdI8KRd 85 10 40   # 19MTR stok clear hujung tahun
+# v36 LC135 2014 RM3,999 (rotated HEVC 1920x1080): transcode to upright H.264 1080x1920
+if [ ! -f public/v36/source.mp4 ]; then
+  mkdir -p public/v36
+  curl -sSL -o public/v36/raw.mp4 "https://drive.usercontent.google.com/download?id=1Qvh2R9kgWWJYjKWGcR8N1bpHgzy1oEom&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v36/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v36/source.mp4
+  rm public/v36/raw.mp4
+fi
+fetch v36 1Qvh2R9kgWWJYjKWGcR8N1bpHgzy1oEom 85 10 40   # 19MTR LC135 2014 RM3,999

@@ -18,6 +18,7 @@ Vertical 1080×1920 edits for TikTok / IG Reels. One shared engine, one folder p
 | `Lc3900` | 19 Motor Trading — LC135 RM3,900, trade-in lebih RM2K, LC restore stock, minimal + outro | 99s |
 | `SmSport` | 19 Motor Trading — SM Sport let go RM1,800 (voice-over), minimal + outro | 47s |
 | `StokClear` | 19 Motor Trading — stok lepas event, clear sebelum hujung tahun (11 model + harga), minimal + outro | 81s |
+| `Lc2014` | 19 Motor Trading — LC135 2014 RM3,999, engine dah repair (voice-over), minimal + outro | 64s |
 | `PostEvent` | 19 Motor Trading — post-event recap (±100 biji terjual), minimal + outro | 126s |
 | `MotorBajet` | 19 Motor Trading — sebaris motor bajet RM1,500–RM2,150 + lokasi event, subtitles + outro | 72s |
 | `EventClearStock` | 19 Motor Trading — event clear stock (Kamis–Ahad 26–29 Nov): infographics only, original video/audio untouched | 117s |
