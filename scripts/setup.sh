@@ -258,3 +258,11 @@ if [ ! -f public/v37/source.mp4 ]; then
   rm public/v37/raw.mp4
 fi
 fetch v37 1b-r9DIKE7IPUBd9yz_BG1ilJgT-DaN-b 85 10 40   # 19MTR LC135 restore merah hitam RM5,500
+# v38 LC135 V6 trade-in RM4,500 (rotated HEVC 1920x1080): transcode to upright H.264 1080x1920
+if [ ! -f public/v38/source.mp4 ]; then
+  mkdir -p public/v38
+  curl -sSL -o public/v38/raw.mp4 "https://drive.usercontent.google.com/download?id=16sdKwhdn1fDcwGOrpSVAvdXXEgc_wQ6n&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v38/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v38/source.mp4
+  rm public/v38/raw.mp4
+fi
+fetch v38 16sdKwhdn1fDcwGOrpSVAvdXXEgc_wQ6n 85 10 40   # 19MTR LC135 V6 trade-in RM4,500

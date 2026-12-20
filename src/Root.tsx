@@ -40,11 +40,12 @@ import { smSport } from "./projects/sm-sport";
 import { stokClear } from "./projects/stok-clear";
 import { lc2014 } from "./projects/lc-2014";
 import { lcMerahHitam } from "./projects/lc-merah-hitam";
+import { lcV6 } from "./projects/lc-v6";
 import { EventPromo, EVENT_FRAMES } from "./projects/event-akhir-tahun/EventPromo";
 import { OutroPreview, OUTRO_FRAMES } from "./brand/Outro19";
 import { OutroTasTechPreview, TT_OUTRO_FRAMES } from "./brand/OutroTasTech";
 
-const PROJECTS: Project[] = [tolakMotor, repairPhone, showroom, stokBaru, ex5Mahal, phoneLama, repairTv, stokWalkthrough, minimalDemo, promoDeepavali, offerBos, antiScam, tolakPhone, stok100, lc2999, lagenda1950, lcV4, lagendaBiru, ex5Restore, yamahaSport, xmaxV1, vario150, lc135Row, eventLelong, eventClearStock, motorBajet, postEvent, postEvent2, tradeInBusuk, pcxTiga, lcBajet, varioLaku, suzukiVs125, lc3900, smSport, stokClear, lc2014, lcMerahHitam];
+const PROJECTS: Project[] = [tolakMotor, repairPhone, showroom, stokBaru, ex5Mahal, phoneLama, repairTv, stokWalkthrough, minimalDemo, promoDeepavali, offerBos, antiScam, tolakPhone, stok100, lc2999, lagenda1950, lcV4, lagendaBiru, ex5Restore, yamahaSport, xmaxV1, vario150, lc135Row, eventLelong, eventClearStock, motorBajet, postEvent, postEvent2, tradeInBusuk, pcxTiga, lcBajet, varioLaku, suzukiVs125, lc3900, smSport, stokClear, lc2014, lcMerahHitam, lcV6];
 
 // Projects hold functions/typed arrays, so pass them by closure instead of
 // (JSON-serialised) defaultProps.
