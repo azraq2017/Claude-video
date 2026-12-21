@@ -266,3 +266,11 @@ if [ ! -f public/v38/source.mp4 ]; then
   rm public/v38/raw.mp4
 fi
 fetch v38 16sdKwhdn1fDcwGOrpSVAvdXXEgc_wQ6n 85 10 40   # 19MTR LC135 V6 trade-in RM4,500
+# v39 Honda Wave R RM2,700 (rotated HEVC 1920x1080): transcode to upright H.264 1080x1920
+if [ ! -f public/v39/source.mp4 ]; then
+  mkdir -p public/v39
+  curl -sSL -o public/v39/raw.mp4 "https://drive.usercontent.google.com/download?id=1IznVoafsx_QfcY366Wk9qNARFzf13HOB&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v39/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v39/source.mp4
+  rm public/v39/raw.mp4
+fi
+fetch v39 1IznVoafsx_QfcY366Wk9qNARFzf13HOB 85 10 40   # 19MTR Honda Wave R RM2,700

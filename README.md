@@ -21,6 +21,7 @@ Vertical 1080×1920 edits for TikTok / IG Reels. One shared engine, one folder p
 | `Lc2014` | 19 Motor Trading — LC135 2014 RM3,999, engine dah repair (voice-over), minimal + outro | 64s |
 | `LcMerahHitam` | 19 Motor Trading — LC135 restore merah hitam RM5,500, walk-in/postage (voice-over), minimal + outro | 49s |
 | `LcV6` | 19 Motor Trading — LC135 V6 unit trade-in RM4,500 + GIVI box (voice-over), minimal + outro | 54s |
+| `WaveR` | 19 Motor Trading — Honda Wave R RM2,700 (normal RM3,050), voice-over, minimal + outro | 52s |
 | `PostEvent` | 19 Motor Trading — post-event recap (±100 biji terjual), minimal + outro | 126s |
 | `MotorBajet` | 19 Motor Trading — sebaris motor bajet RM1,500–RM2,150 + lokasi event, subtitles + outro | 72s |
 | `EventClearStock` | 19 Motor Trading — event clear stock (Kamis–Ahad 26–29 Nov): infographics only, original video/audio untouched | 117s |
