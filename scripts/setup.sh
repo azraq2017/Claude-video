@@ -274,3 +274,11 @@ if [ ! -f public/v39/source.mp4 ]; then
   rm public/v39/raw.mp4
 fi
 fetch v39 1IznVoafsx_QfcY366Wk9qNARFzf13HOB 85 10 40   # 19MTR Honda Wave R RM2,700
+# v40 Demak (rupa LC V1) RM1,500 (rotated HEVC 1920x1080): transcode to upright H.264 1080x1920
+if [ ! -f public/v40/source.mp4 ]; then
+  mkdir -p public/v40
+  curl -sSL -o public/v40/raw.mp4 "https://drive.usercontent.google.com/download?id=1JzGN6w2lGVPeE6B8O7cFEcrYJHYATyir&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v40/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v40/source.mp4
+  rm public/v40/raw.mp4
+fi
+fetch v40 1JzGN6w2lGVPeE6B8O7cFEcrYJHYATyir 85 10 40   # 19MTR Demak (rupa LC V1) RM1,500
