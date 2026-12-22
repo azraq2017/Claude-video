@@ -298,3 +298,11 @@ if [ ! -f public/v42/source.mp4 ]; then
   rm public/v42/raw.mp4
 fi
 fetch v42 1qTlPCbYVBSVk9fWtEiu8dDdjoCnYLr43 85 10 40   # 19MTR Honda Beat 2020 RM2,999
+# v43 EX5 Dream hitam restore RM4,999 (rotated HEVC 1920x1080): transcode to upright H.264 1080x1920
+if [ ! -f public/v43/source.mp4 ]; then
+  mkdir -p public/v43
+  curl -sSL -o public/v43/raw.mp4 "https://drive.usercontent.google.com/download?id=1k9cjb3ce67AxdhRLhT6O7ziKxM_zfdpa&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v43/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v43/source.mp4
+  rm public/v43/raw.mp4
+fi
+fetch v43 1k9cjb3ce67AxdhRLhT6O7ziKxM_zfdpa 85 10 40   # 19MTR EX5 Dream hitam restore RM4,999
