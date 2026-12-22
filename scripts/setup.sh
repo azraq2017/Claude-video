@@ -290,3 +290,11 @@ if [ ! -f public/v41/source.mp4 ]; then
   rm public/v41/raw.mp4
 fi
 fetch v41 1hodnbtbUz1QFnyYwP7xjcvCF6VRC0xOq 85 10 40   # 19MTR Honda Wave 125 Ultimo RM2,999
+# v42 Honda Beat 2020 RM2,999 (rotated HEVC 1920x1080): transcode to upright H.264 1080x1920
+if [ ! -f public/v42/source.mp4 ]; then
+  mkdir -p public/v42
+  curl -sSL -o public/v42/raw.mp4 "https://drive.usercontent.google.com/download?id=1qTlPCbYVBSVk9fWtEiu8dDdjoCnYLr43&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v42/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v42/source.mp4
+  rm public/v42/raw.mp4
+fi
+fetch v42 1qTlPCbYVBSVk9fWtEiu8dDdjoCnYLr43 85 10 40   # 19MTR Honda Beat 2020 RM2,999
