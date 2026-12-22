@@ -306,3 +306,11 @@ if [ ! -f public/v43/source.mp4 ]; then
   rm public/v43/raw.mp4
 fi
 fetch v43 1k9cjb3ce67AxdhRLhT6O7ziKxM_zfdpa 85 10 40   # 19MTR EX5 Dream hitam restore RM4,999
+# v44 Y15ZR V2 2023 RM5,999 (rotated HEVC 1920x1080): transcode to upright H.264 1080x1920
+if [ ! -f public/v44/source.mp4 ]; then
+  mkdir -p public/v44
+  curl -sSL -o public/v44/raw.mp4 "https://drive.usercontent.google.com/download?id=15DFuuOtGp8L8pTkcXCzhlieA8972kXQO&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v44/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v44/source.mp4
+  rm public/v44/raw.mp4
+fi
+fetch v44 15DFuuOtGp8L8pTkcXCzhlieA8972kXQO 85 10 40   # 19MTR Y15ZR V2 2023 RM5,999
