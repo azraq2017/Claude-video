@@ -330,3 +330,11 @@ if [ ! -f public/v46/source.mp4 ]; then
   rm public/v46/raw.mp4
 fi
 fetch v46 1olUmBHZJCFZaaR3PSEopS4eaHx_tEN-I 85 10 40   # 19MTR SYM Sport Rider 125i RM1,999
+# v47 Honda RS150R V2 RM2,700 (rotated HEVC 1920x1080): transcode to upright H.264 1080x1920
+if [ ! -f public/v47/source.mp4 ]; then
+  mkdir -p public/v47
+  curl -sSL -o public/v47/raw.mp4 "https://drive.usercontent.google.com/download?id=1Bid9ny2bZaQPhTmDnJPJaua3tBVJ4psQ&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v47/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v47/source.mp4
+  rm public/v47/raw.mp4
+fi
+fetch v47 1Bid9ny2bZaQPhTmDnJPJaua3tBVJ4psQ 85 10 40   # 19MTR Honda RS150R V2 RM2,700

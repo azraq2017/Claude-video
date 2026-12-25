@@ -97,7 +97,9 @@
     "preview:v45": "remotion render LcMurah out/lcmurah_preview_720p.mp4 --scale=0.6666666666666666 --crf=24 --timeout=120000",
     "render:v45": "remotion render LcMurah out/lcmurah_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/lcmurah_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/lcmurah_FINAL_1080p.mp4",
     "preview:v46": "remotion render SportRider out/sportrider_preview_720p.mp4 --scale=0.6666666666666666 --crf=24 --timeout=120000",
-    "render:v46": "remotion render SportRider out/sportrider_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/sportrider_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/sportrider_FINAL_1080p.mp4"
+    "render:v46": "remotion render SportRider out/sportrider_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/sportrider_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/sportrider_FINAL_1080p.mp4",
+    "preview:v47": "remotion render RsV2 out/rsv2_preview_720p.mp4 --scale=0.6666666666666666 --crf=24 --timeout=120000",
+    "render:v47": "remotion render RsV2 out/rsv2_final.mp4 --crf=18 --timeout=120000 && ffmpeg -y -v error -i out/rsv2_final.mp4 -c:v copy -af alimiter=limit=0.84:attack=2:release=50:level=false -c:a aac -b:a 256k -ar 48000 -movflags +faststart out/rsv2_FINAL_1080p.mp4"
   },
   "dependencies": {
     "@fontsource/anton": "^5.3.0",
