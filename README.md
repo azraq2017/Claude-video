@@ -27,6 +27,7 @@ Vertical 1080×1920 edits for TikTok / IG Reels. One shared engine, one folder p
 | `Beat2020` | 19 Motor Trading — Honda Beat 2020 RM2,999, unit trade-in first owner (voice-over), minimal + outro | 59s |
 | `Ex5DreamHitam` | 19 Motor Trading — EX5 Dream hitam siap restore RM4,999 (voice-over), minimal + outro | 56s |
 | `Y15V2` | 19 Motor Trading — Y15ZR V2 2023 RM5,999, aksesori purple (voice-over), minimal + outro | 70s |
+| `LcMurah` | 19 Motor Trading — LC135 2012/2013 RM3,500 (biasa RM3,999) + box (voice-over), minimal + jackpot + outro | 52s |
 | `PostEvent` | 19 Motor Trading — post-event recap (±100 biji terjual), minimal + outro | 126s |
 | `MotorBajet` | 19 Motor Trading — sebaris motor bajet RM1,500–RM2,150 + lokasi event, subtitles + outro | 72s |
 | `EventClearStock` | 19 Motor Trading — event clear stock (Kamis–Ahad 26–29 Nov): infographics only, original video/audio untouched | 117s |

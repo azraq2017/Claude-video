@@ -314,3 +314,11 @@ if [ ! -f public/v44/source.mp4 ]; then
   rm public/v44/raw.mp4
 fi
 fetch v44 15DFuuOtGp8L8pTkcXCzhlieA8972kXQO 85 10 40   # 19MTR Y15ZR V2 2023 RM5,999
+# v45 LC135 2012/2013 RM3,500 (rotated HEVC 1920x1080): transcode to upright H.264 1080x1920
+if [ ! -f public/v45/source.mp4 ]; then
+  mkdir -p public/v45
+  curl -sSL -o public/v45/raw.mp4 "https://drive.usercontent.google.com/download?id=1C_zMlYgvDFGC73BqqPm5bm1tzjMDO8TX&export=download&confirm=t"
+  ffmpeg -v error -y -i public/v45/raw.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart public/v45/source.mp4
+  rm public/v45/raw.mp4
+fi
+fetch v45 1C_zMlYgvDFGC73BqqPm5bm1tzjMDO8TX 85 10 40   # 19MTR LC135 2012/2013 RM3,500
